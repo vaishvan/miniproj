@@ -27,8 +27,8 @@ Install required packages:
 Set your OpenAI API key:
 
 
-```import os
-os.environ["OPENAI_API_KEY"] = "your_openai_api_key_here"  # Or ensure OPEN_AI_KEY is set```
+import os
+os.environ["OPENAI_API_KEY"] = "your_openai_api_key_here"  # Or ensure OPEN_AI_KEY is set
 
 Import and configure DSPy:
 
