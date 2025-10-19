@@ -1,6 +1,6 @@
  Optimizing LLM Stepwise Problem Solving with DSPy
 Overview
-This Colab notebook demonstrates how to optimize a Large Language Model (LLM) using DSPy to solve difficult quantitative problems, such as JEE Advanced physics and math questions, with step-by-step reasoning while minimizing the number of model calls (prompts).
+This Colab notebook demonstrates how to optimize a Large Language Model (LLM) using DSPy to solve difficult quantitative problems, such as JEE Advanced physics and math questions, with step by step reasoning while minimizing the number of model calls (prompts).
 We aim to achieve:
 Accurate reasoning: The LLM produces correct, chain-of-thought solutions.
 
